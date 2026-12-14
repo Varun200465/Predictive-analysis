@@ -1,0 +1,47 @@
+{
+  "dataset_rows": 10000,
+  "failure_rate": 0.0525,
+  "best_model": "Random Forest (class weights)",
+  "threshold": 0.08,
+  "test": {
+    "n": 2000,
+    "failures": 105,
+    "TP": 101,
+    "FP": 103,
+    "FN": 4,
+    "TN": 1792,
+    "precision": 0.4950980392156863,
+    "recall": 0.9619047619047619,
+    "F1": 0.6537216828478964,
+    "PR_AUC": 0.9165513834518916
+  },
+  "cv5": {
+    "precision": 0.5099800399201597,
+    "recall": 0.9733333333333334
+  },
+  "isolation_forest": {
+    "precision": 0.22033898305084745,
+    "recall": 0.24761904761904763
+  },
+  "shap_top": {
+    "tool_wear": 1.6119999885559082,
+    "temp_diff": 1.1950000524520874,
+    "power_w": 1.1729999780654907,
+    "rpm": 0.8659999966621399,
+    "wear_x_torque": 0.5149999856948853,
+    "torque": 0.3070000112056732,
+    "process_temp": 0.26600000262260437,
+    "air_temp": 0.24799999594688416,
+    "type_enc": 0.2070000022649765
+  },
+  "business": {
+    "cost_no_model": 1050000,
+    "cost_with_model": 91500,
+    "saving": 958500,
+    "saving_pct": 0.9128571428571428,
+    "assumptions": {
+      "missed_failure_cost": 10000,
+      "false_alarm_cost": 500
+    }
+  }
+}
